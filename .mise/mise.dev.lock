@@ -33,9 +33,9 @@ url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/79
 provenance = "github-attestations"
 
 [[tools."npm:@commitlint/cli"]]
-version = "21.2.4"
+version = "21.3.0"
 backend = "npm:@commitlint/cli"
 
 [[tools."npm:@commitlint/config-conventional"]]
-version = "21.2.4"
+version = "21.3.0"
 backend = "npm:@commitlint/config-conventional"
