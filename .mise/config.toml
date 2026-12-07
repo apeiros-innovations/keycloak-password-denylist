@@ -1,6 +1,6 @@
 [tools]
 node = "26.14.0"
-"aqua:cli/cli" = "2.106.0"
+"aqua:cli/cli" = "2.106.1"
 "aqua:casey/just" = "1.59.0"
 "aqua:google/yamlfmt" = "0.21.0"
 "aqua:gitleaks/gitleaks" = "8.30.1"
