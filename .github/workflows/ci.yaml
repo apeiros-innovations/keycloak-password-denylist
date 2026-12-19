@@ -119,7 +119,7 @@ jobs:
       statuses: read
     steps:
       - name: Require every selected check
-        uses: apeiros-innovations/common/.github/actions/ci-gate@f45e78ff00050a0bc8ee14930ebca39a1ce0ba2f # v4.0.0
+        uses: apeiros-innovations/common/.github/actions/ci-gate@10101219c3d20bba77a8b6437f1f41bbee955cd5 # v5.0.0
         with:
           needs: ${{ toJSON(needs) }}
           expected: >-
