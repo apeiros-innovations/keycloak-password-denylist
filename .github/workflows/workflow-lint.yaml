@@ -121,7 +121,7 @@ jobs:
           python-version: ${{ fromJSON(steps.tool-versions.outputs.versions)['python'] }}
       - name: Lint workflows with reviewdog
         if: steps.actionlint-changes.outputs.workflows != 'false'
-        uses: reviewdog/action-actionlint/dockerless@63472f129a96809089d4399247e62e489ab2d3ec  # v1.85.1
+        uses: reviewdog/action-actionlint/dockerless@baca625080939c679f32b67cc19d618524b0adc2  # v1.85.2
         with:
           reporter: github-check
           filter_mode: nofilter
