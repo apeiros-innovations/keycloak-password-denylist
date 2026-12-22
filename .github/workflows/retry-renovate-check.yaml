@@ -24,4 +24,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Retry the required CI check
-        uses: apeiros-innovations/common/.github/actions/retry-renovate-check@1447e114587c60ded514da66607a8f8449dc4f18 # v6.0.0
+        uses: apeiros-innovations/common/.github/actions/retry-renovate-check@bd9d1af724edffea7259fcdb76fc291807462688 # v6.0.1
