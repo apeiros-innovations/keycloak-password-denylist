@@ -20,9 +20,6 @@ defaults:
   run:
     shell: bash
 
-env:
-  MISE_ENV: ci
-
 jobs:
   scope:
     name: Select affected checks
@@ -89,6 +86,8 @@ jobs:
       - name: Install Vendir
         uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01  # v5.6.2
         with:
+          version: 2026.12.12
+          mise_env: ci
           cache: false
           github_token: ${{ github.token }}
 

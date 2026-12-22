@@ -21,7 +21,6 @@ defaults:
     shell: bash
 
 env:
-  MISE_ENV: ci
   LC_ALL: C
   ROOTFS_DIRECTORY: dist/rootfs
   PASSWORD_FILE: dist/rootfs/xato-net-10-million-passwords-1000000.txt
@@ -52,6 +51,8 @@ jobs:
       - name: Install locked tools
         uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01  # v5.6.2
         with:
+          version: 2026.12.12
+          mise_env: ci
           cache: false
           github_token: ${{ github.token }}
 
