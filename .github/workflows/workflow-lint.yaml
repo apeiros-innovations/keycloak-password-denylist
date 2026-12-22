@@ -5,8 +5,6 @@ on:
   workflow_call: null
 
 permissions: {}
-env:
-  MISE_ENV: ci
 concurrency:
   group: workflow-quality-${{ github.ref }}
   cancel-in-progress: true
@@ -103,6 +101,8 @@ jobs:
         env:
           MISE_ENABLE_TOOLS: aqua:zizmorcore/zizmor
         with:
+          version: 2026.12.12
+          mise_env: ci
           install_args: --locked aqua:zizmorcore/zizmor
           cache: false
           add_shims_to_path: false
