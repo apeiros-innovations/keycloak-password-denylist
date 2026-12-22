@@ -101,7 +101,7 @@ jobs:
         env:
           MISE_ENABLE_TOOLS: aqua:zizmorcore/zizmor
         with:
-          version: 2026.12.12
+          version: 2026.12.13
           mise_env: ci
           install_args: --locked aqua:zizmorcore/zizmor
           cache: false
