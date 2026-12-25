@@ -225,7 +225,7 @@ version = "0.25.0"
 backend = "npm:markdownlint-cli2"
 
 [[tools."npm:oxfmt"]]
-version = "0.83.0"
+version = "0.84.0"
 backend = "npm:oxfmt"
 
 [[tools."pipx:yamllint"]]
